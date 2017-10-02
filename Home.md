@@ -1,6 +1,6 @@
 **Framework**
 # NotchToolkit
-Enabling developers to use the iPhone X notch space in creative ways
+Enabling developers to use the iPhone X notch space in creative ways.
 
 ***
 
