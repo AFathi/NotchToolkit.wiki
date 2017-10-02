@@ -11,7 +11,7 @@ The NotchToolkit framework is built using Apple's UIKit to create a `UIView` wit
 
 ## Topics
 ### Classes 
-`class` [NotchToolbar](#)
+`class` [NotchToolbar](https://github.com/AFathi/NotchToolkit/wiki/NotchToolbar)
 
 _The `NotchToolbar` is the class that handles the initialization and configuration of the NotchBar, initializing the protocols, and triggering protocols when an events are changed._
 
