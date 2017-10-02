@@ -7,6 +7,8 @@ Enabling developers to use the iPhone X notch space in creative ways.
 ## Overview
 The NotchToolkit framework is built using Apple's UIKit to create a `UIView` with `UICollectionView` subview that tracks the iPhone X notch in all orientations. The view and collection view can be configured using variables supported in the framework.
 
+![Demo](https://github.com/AFathi/NotchToolkit/blob/master/preview.gif)
+
 ## Topics
 ### Classes 
 `class` [NotchToolbar](#)
