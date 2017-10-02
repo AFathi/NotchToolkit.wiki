@@ -20,8 +20,8 @@ _The `NotchToolbar` is the class that handles the initialization and configurati
 _The `NotchBar` is the class that handles drawing the notch bezier path, mode, height, background color, corner radii, animation intervals, and the visibility of the view._
 
 ### Protocols 
-`protocol` [NotchToolbarDelegate](#)
+`protocol` [NotchToolbarDelegate](https://github.com/AFathi/NotchToolkit/wiki/NotchToolbarDelegate)
 
 _The `NotchToolbarDelegate` protocol defines the methods that handle events related to device orientation changes and tool icons selection._
 ### Reference
-[NotchToolkit Enumerations](#) 
+[NotchToolkit Enumerations](https://github.com/AFathi/NotchToolkit/wiki/NotchToolkit-Enumerations) 
