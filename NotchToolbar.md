@@ -77,4 +77,4 @@ A method that allows you to show and hide the `NotchBar`. This method automatica
 To get the current `NotchBar` visibility, use `notch.isVisible`.
 
 #### func `autoResize()`
-A method that automatically resize the `NotchBar`. You must call this method in `deviceDidRotate` delegate in order to have the `NotchBar` working properly in different device orientations.
+A method that automatically resize the `NotchBar`. You must call this method in [`deviceDidRotate`](https://github.com/AFathi/NotchToolkit/wiki/_new#func-devicedidrotate) delegate in order to have the `NotchBar` working properly in different device orientations.
