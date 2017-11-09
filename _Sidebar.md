@@ -2,6 +2,7 @@
 
 #### [Intro](https://github.com/AFathi/NotchToolkit/wiki)
 ## Classes
+#### [NotchImageView](https://github.com/AFathi/NotchToolkit/wiki/NotchImageView)
 #### [NotchToolbar](https://github.com/AFathi/NotchToolkit/wiki/NotchToolbar)
 #### [NotchBar](https://github.com/AFathi/NotchToolkit/wiki/NotchBar)
 ## Protocols
