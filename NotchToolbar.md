@@ -67,7 +67,7 @@ A variable that allows you to change the color of the title in an array of `[Str
 
 #### func `prepare(in vc:UIViewController)`
 
-Prepares the toolbar with default configurations in a `UIViewController`. To customize your `NotchToolbar`, make sure to configure it with the new settings before calling `prepare(in vc:UIViewController)`.
+Prepares the `NotchToolbar` with default configurations in a `UIViewController`. To customize your `NotchToolbar`, make sure to configure it with the new settings before calling `prepare(in vc:UIViewController)`.
 
 ### Displaying and Resizing the [`notch`](#var-notch-notchbar)
 
