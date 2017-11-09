@@ -32,7 +32,7 @@ Initialize with a `UIImage`
 
 #### func `prepare(in vc:UIViewController)`
 
-Prepares the toolbar with default configurations in a `UIViewController`. To customize your `NotchImageView`, make sure to configure it with the new settings before calling `prepare(in vc:UIViewController)`.
+Prepares the `NotchImageView` with default configurations in a `UIViewController`. To customize your `NotchImageView`, make sure to configure it with the new settings before calling `prepare(in vc:UIViewController)`.
 
 ### Displaying and Resizing the [`notch`](#var-notch-notchbar)
 
