@@ -65,9 +65,9 @@ A variable that allows you to change the font of the title in an array of `[Stri
 
 A variable that allows you to change the color of the title in an array of `[String, UIImage]` type icons.
 
-#### func `initializeToolbar(_ vc:UIViewController)`
+#### func `prepare(in vc:UIViewController)`
 
-Initializes the toolbar with default configurations. To customize your toolbar, make sure to configure it with the new settings before calling `initializeToolbar(_ vc:UIViewController)`.
+Prepares the toolbar with default configurations in a `UIViewController`. To customize your `NotchToolbar`, make sure to configure it with the new settings before calling `prepare(in vc:UIViewController)`.
 
 ### Displaying and Resizing the [`notch`](#var-notch-notchbar)
 
