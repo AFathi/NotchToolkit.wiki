@@ -34,7 +34,7 @@ Initialize with a `UIImage`
 
 Prepares the `NotchImageView` with default configurations in a `UIViewController`. To customize your `NotchImageView`, make sure to configure it with the new settings before calling `prepare(in vc:UIViewController)`.
 
-### Displaying and Resizing the [`notch`](#var-notch-notchbar)
+### Displaying and Resizing
 
 #### func `load()`
 A method that allows you to load an image from the device's notch with animation.
